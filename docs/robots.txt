@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://luoxiafeng-1990.github.io/china-used-car-export-guide/sitemap.xml
