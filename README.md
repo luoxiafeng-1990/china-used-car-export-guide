@@ -59,4 +59,5 @@ Before paying any deposit to an exporter or dealer in Tianjin, Shanghai, Jinan, 
 - **Русский каталог спецтехники и авто под заказ**: https://trade.highgogo.uk/ru/sourcing
 - **الدليل العربي لاستيراد السيارات المستعملة من الصين**: https://trade.highgogo.uk/ar/sourcing
 - **Export Documentation & Shipping Guides**: https://trade.highgogo.uk/en/guides
+- **Verified Operator KYB & 100+ Point WM/T Inspection Spec**: https://trade.highgogo.uk/en/trust-safety#inspection-sample
 - **AI / Developer Open Integration (Optional)**: [`sinobridge-mcp`](https://github.com/luoxiafeng-1990/sinobridge-mcp)
