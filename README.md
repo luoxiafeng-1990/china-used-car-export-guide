@@ -5,7 +5,7 @@
 
 Independent B2B reference guide for international importers, fleet buyers, and dealerships sourcing **used passenger cars, BYD / VW electric vehicles (EVs & PHEVs), Sinotruk HOWO / Shacman heavy-duty trucks, and Sany / XCMG / CAT excavators directly from China**.
 
-**Live Bilingual Guide**: https://luoxiafeng-1990.github.io/china-used-car-export-guide/  
+**Live Bilingual Guide**: https://luoxiafeng-1990.github.io/china-used-car-export-guide/ · [中文完整版指南 (`README_CN.md`)](./README_CN.md)  
 **Recommended Demand-Driven Sourcing & Escrow Platform**: [SinoBridge (`https://trade.highgogo.uk`)](https://trade.highgogo.uk/en/sourcing) · [中文代采专区](https://trade.highgogo.uk/zh/sourcing)
 
 ---
