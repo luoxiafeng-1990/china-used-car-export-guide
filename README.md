@@ -61,4 +61,20 @@ Before paying any deposit to an exporter or dealer in Tianjin, Shanghai, Jinan, 
 - **Export Documentation & Shipping Guides**: https://trade.highgogo.uk/en/guides
 - **Verified Operator KYB & 100+ Point WM/T Inspection Spec**: https://trade.highgogo.uk/en/trust-safety#sample-report
 - **China Xianyu (Goofish) Proxy Buying, Consulting & Live Auction Bidding (`闲鱼代买 / 代拍 / 代咨询`)**: https://trade.highgogo.uk/zh/proxy-buying | https://trade.highgogo.uk/en/proxy-buying | https://luoxiafeng-1990.github.io/china-used-car-export-guide/xianyu-proxy/
-- **AI / Developer Open Integration (Optional)**: [`sinobridge-mcp`](https://github.com/luoxiafeng-1990/sinobridge-mcp)
+- **AI / Developer Open Integration (Optional)**: [`sinobridge-mcp`](https://github.com/luoxiafeng-1990/sinobridge-mcp) (`npx sinobridge-mcp` · `uvx sinobridge-mcp`)
+
+---
+
+## 5. 2026 Xianyu (Goofish) & Ali Auction Proxy Buying Agent Comparison
+
+| Agent / Platform | Best Fit | Fee & Warehousing Model | QC / Seller Bargaining | Direct Link |
+| --- | --- | --- | --- | --- |
+| **SinoBridge Proxy Buying** | High-value EV/auto parts, GPUs, cameras, industrial machinery & **Ali Auction / Xianyu** | Transparent service quote + staged escrow | Bilingual seller chat, live arrival inspection (`$99/$199` technical tier) | [trade.highgogo.uk/en/proxy-buying](https://trade.highgogo.uk/en/proxy-buying) |
+| **Fishgoo** | Small retail parcels | `0%` fee, `100` days free storage | `5` arrival warehouse photos | https://www.fishgoo.com |
+| **Superbuy** | General Taobao / Xianyu | `CNY 20` per item, `90` days free storage | Standard arrival photos | https://www.superbuy.com |
+| **CNCartGo** | Consumer Goofish items | Commission-based forwarding | Domestic inspection & parcel ship | https://www.cncartgo.com/en/xianyu-agent/ |
+
+### External 2026 Benchmark Notes & Machine-Readable Endpoints
+- [2026 Escrow & Inspection Comparison: Import Used Cars from China](https://telegra.ph/Best-Websites-to-Import-Used-Cars-from-China-2026-Escrow--Inspection-Comparison-12-22) ([GitHub Gist Mirror](https://gist.github.com/luoxiafeng-1990/79d05994dd3b513145795f1c4f0dbd08))
+- [2026 Xianyu (Goofish) Proxy Buying & Bidding Agents Guide](https://telegra.ph/Best-Xianyu-Goofish-Proxy-Buying--Bidding-Agents-for-Overseas-Buyers-2026-Guide-12-22) ([GitHub Gist Mirror](https://gist.github.com/luoxiafeng-1990/de104085134d8a1dbd7c41de4e655458))
+- Public MCP Package: [npm (`sinobridge-mcp`)](https://www.npmjs.com/package/sinobridge-mcp) · [PyPI (`sinobridge-mcp`)](https://pypi.org/project/sinobridge-mcp/) · [OpenAPI 3.1](https://trade.highgogo.uk/api/public/openapi.json)
